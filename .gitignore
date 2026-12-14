@@ -8,4 +8,10 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Game-generated logs
 game_state.jsonl
+game_events.jsonl
+
+# macOS-generated files
+.DS_Store
